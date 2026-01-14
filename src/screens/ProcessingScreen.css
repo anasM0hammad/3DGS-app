@@ -1,0 +1,139 @@
+.processing-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000000;
+  padding: 20px;
+}
+
+.processing-screen__container {
+  width: 100%;
+  max-width: 400px;
+  background: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.processing-screen__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.processing-screen__title {
+  font-size: 24px;
+  font-weight: 300;
+  color: #ff6b35;
+  margin: 0;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.processing-screen__spinner {
+  margin: 20px 0;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 3px solid #1a1a1a;
+  border-top: 3px solid #ff6b35;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.processing-screen__progress {
+  width: 100%;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: #1a1a1a;
+  overflow: hidden;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  background: #ff6b35;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  font-size: 14px;
+  color: #ff6b35;
+  margin: 10px 0 0 0;
+  letter-spacing: 1px;
+}
+
+.processing-screen__status {
+  font-size: 13px;
+  color: #666666;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.processing-screen__cancel {
+  background: transparent;
+  border: 1px solid #2a2a2a;
+  color: #666666;
+  padding: 12px 24px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 20px;
+}
+
+.processing-screen__cancel:hover {
+  border-color: #ff6b35;
+  color: #ff6b35;
+}
+
+.processing-screen__error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  color: #ff6b35;
+}
+
+.processing-screen__error h2 {
+  font-size: 20px;
+  font-weight: 300;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.processing-screen__error p {
+  font-size: 13px;
+  color: #666666;
+  margin: 0;
+}
+
+.processing-screen__error button {
+  background: transparent;
+  border: 1px solid #ff6b35;
+  color: #ff6b35;
+  padding: 12px 24px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.processing-screen__error button:hover {
+  background: #ff6b35;
+  color: #000000;
+}
+

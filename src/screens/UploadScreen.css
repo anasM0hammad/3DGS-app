@@ -1,0 +1,146 @@
+.upload-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000000;
+  padding: 20px;
+}
+
+.upload-screen__container {
+  width: 100%;
+  max-width: 400px;
+  background: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  padding: 60px 40px;
+}
+
+.upload-screen__header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.upload-screen__title {
+  font-size: 32px;
+  font-weight: 300;
+  color: #ff6b35;
+  margin: 0 0 12px 0;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.upload-screen__subtitle {
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.upload-screen__content {
+  margin-bottom: 40px;
+}
+
+.upload-screen__preview {
+  background: #0f0f0f;
+  border: 1px solid #222222;
+  padding: 20px;
+  margin-bottom: 40px;
+}
+
+.upload-screen__preview-text {
+  font-size: 13px;
+  font-weight: 400;
+  color: #ff6b35;
+  margin: 0 0 8px 0;
+  letter-spacing: 0.5px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.upload-screen__check-icon {
+  color: #00ff88;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+.upload-screen__section {
+  margin-bottom: 40px;
+}
+
+.upload-screen__section-title {
+  font-size: 13px;
+  color: #888888;
+  margin: 0 0 20px 0;
+  font-weight: 400;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.upload-screen__divider {
+  position: relative;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.upload-screen__divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #1a1a1a;
+  z-index: 0;
+}
+
+.upload-screen__divider span {
+  position: relative;
+  z-index: 1;
+  background: #0a0a0a;
+  padding: 0 20px;
+  font-size: 11px;
+  color: #444444;
+  letter-spacing: 1px;
+  font-weight: 300;
+}
+
+.upload-screen__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.upload-screen__buttons--single {
+  gap: 0;
+}
+
+.upload-screen__formats {
+  font-size: 11px;
+  color: #555555;
+  margin: 16px 0 0 0;
+  text-align: center;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+.upload-screen__footer {
+  text-align: center;
+  padding-top: 30px;
+  border-top: 1px solid #1a1a1a;
+}
+
+.upload-screen__hint {
+  font-size: 12px;
+  color: #444444;
+  margin: 0;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
